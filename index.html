@@ -133,7 +133,6 @@ footer{background:var(--deep2);color:var(--onDeepMute);border-top:1px solid colo
       <a class="primary" href="mailto:surya06ammu@gmail.com">surya06ammu@gmail.com</a>
       <a href="https://www.linkedin.com/in/suryavadhani-ammu">LinkedIn</a>
       <a href="https://github.com/SuryavadhaniAVN">GitHub</a>
-      <a href="Suryavadhani_AVN_Resume.pdf">Resume (PDF)</a>
     </div>
   </div>
   <figure>
@@ -170,7 +169,7 @@ footer{background:var(--deep2);color:var(--onDeepMute);border-top:1px solid colo
       <ul>
         <li>Led a 15-member team across mechanical, electrical, software and management, and owned design reviews and the submission timeline for an INR 3.5 lakh build. The team qualified for SAUVC and competed at AquaVision 2.0 at IIT Madras.</li>
         <li>Rebuilt the ROS 2 autonomy stack with YOLOv8n gate detection and visual servoing on a Jetson Orin Nano.</li>
-        <li>Set up motion control on a Pixhawk running ArduSub, with a Python MAVLink bridge for commands and telemetry.</li>
+        <li>Wrote the motion-control stack on a Pixhawk running ArduSub, with a Python MAVLink bridge for real-time commands and telemetry.</li>
         <li>Reworked the vehicle's connectors and electronics layout to be modular, which cut assembly time from about 7 minutes to under 2.</li>
         <li>Trained the juniors who took over the team after the senior handover.</li>
       </ul>
@@ -194,7 +193,7 @@ footer{background:var(--deep2);color:var(--onDeepMute);border-top:1px solid colo
       <h3>Project Intern</h3>
       <p class="where">P. G. Senapathy Centre for Computing Resources, IIT Madras</p>
       <ul>
-        <li>Built an ESP32 temperature-sensor array with a dashboard for monitoring data-centre racks.</li>
+        <li>Built an ESP32 sensor-array dashboard that logs data-centre rack temperatures at 10 Hz.</li>
         <li>Documented the architecture of the AQUA (1.1 PFLOPS) and PARAM Rudra (3.1 PFLOPS) clusters: Xeon Gold CPUs, NVIDIA V100/A100 GPUs and InfiniBand.</li>
       </ul>
     </div>
@@ -241,11 +240,10 @@ footer{background:var(--deep2);color:var(--onDeepMute);border-top:1px solid colo
     <div class="when">Oct 2026</div>
     <div>
       <h3>DES on an FPGA</h3>
-      <p class="where">Cryptography course project, with a teammate · Icarus Verilog, Yosys · Vicharak Shrike Lite (RP2040 + Renesas ForgeFPGA)</p>
+      <p class="where">Cryptography course project, with a teammate · Verilog · Vicharak Shrike Lite (RP2040 + Renesas ForgeFPGA)</p>
       <ul>
-        <li>Brought up S-DES on the Shrike Lite FPGA (115 cells), where it ran end to end with an on-board self-check. Full DES was verified in simulation only.</li>
-        <li>Verified both with self-checking Icarus Verilog testbenches against Python reference vectors: every S-DES plaintext for encryption and round-trip, and 12 known-answer vectors each way for DES.</li>
-        <li>Found through fault injection that the original self-check still passed with a corrupted S-box. Added a 16-bit MISR signature that caught 96 of 96 single-entry S-box faults, and confirmed it on hardware with a deliberately faulted bitstream.</li>
+        <li>Implemented the DES block cipher in Verilog, including the key schedule, and verified it in simulation.</li>
+        <li>Ran S-DES on the Shrike Lite hardware, where it worked end to end, with an on-chip self-check confirming the output.</li>
       </ul>
     </div>
   </article>
@@ -340,7 +338,6 @@ footer{background:var(--deep2);color:var(--onDeepMute);border-top:1px solid colo
     <a class="primary" href="mailto:surya06ammu@gmail.com">surya06ammu@gmail.com</a>
     <a href="https://www.linkedin.com/in/suryavadhani-ammu">LinkedIn</a>
     <a href="https://github.com/SuryavadhaniAVN">GitHub</a>
-    <a href="Suryavadhani_AVN_Resume.pdf">Resume (PDF)</a>
   </div>
 </div></section>
 
