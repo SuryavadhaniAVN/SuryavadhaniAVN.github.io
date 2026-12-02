@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suryavadhani AVN · Links</title>
+<meta name="description" content="Resume, LinkedIn, portfolio and contact for Suryavadhani AVN.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Same palette as the portfolio: deep sea teal, sand, muted coral. One column of large tap targets for a phone. */
+:root{color-scheme:light dark;
+  --deep:light-dark(#1d4a58,#0d2a33);--deep2:light-dark(#163b47,#0a222a);
+  --onDeep:#eef4f3;--onDeepMute:#b6cdd0;--accent:light-dark(#c4694c,#d98b70);
+  --row:light-dark(#f5f2ec,#14262d);--rowInk:light-dark(#1c2a30,#e3e9ea);--rowMute:light-dark(#5c6b70,#9fb0b4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;min-height:100dvh;background:linear-gradient(170deg,var(--deep),var(--deep2));color:var(--onDeep);
+  font:16px/1.5 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;justify-content:center}
+main{width:100%;max-width:460px;padding:44px 20px 36px;display:flex;flex-direction:column;align-items:center}
+img.av{width:104px;height:104px;border-radius:50%;object-fit:cover;border:3px solid color-mix(in srgb,var(--onDeep) 25%,transparent)}
+h1{font:600 34px/1.1 "IBM Plex Sans Condensed",sans-serif;margin:18px 0 6px;text-align:center}
+.sub{color:var(--onDeepMute);text-align:center;margin:0 0 28px;max-width:30em}
+nav{width:100%;display:grid;gap:12px}
+nav a{display:flex;align-items:center;gap:14px;min-height:60px;padding:12px 18px;border-radius:14px;background:var(--row);color:var(--rowInk);text-decoration:none;transition:transform .15s}
+nav a:active{transform:scale(.98)}
+nav a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+nav a.main{background:var(--accent);color:#fff}
+nav a.main small{color:#fff;opacity:.9}
+nav svg{flex:none;width:24px;height:24px}
+nav span{display:flex;flex-direction:column;line-height:1.3}
+nav b{font-weight:600}
+nav small{font-size:13.5px;color:var(--rowMute)}
+footer{margin-top:28px;font-size:13.5px;color:var(--onDeepMute);text-align:center}
+@media (prefers-reduced-motion:reduce){nav a{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <img class="av" src="../media/avatar.jpg" alt="Suryavadhani AVN" width="104" height="104">
+  <h1>Suryavadhani AVN</h1>
+  <p class="sub">Final-year ECE at VIT Vellore. Embedded systems and robot hardware: underwater vehicles, ground vehicles and robot arms.</p>
+  <nav aria-label="Links">
+    <a class="main" href="../Suryavadhani_AVN_Resume.pdf">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>
+      <span><b>Resume</b><small>One page, PDF</small></span>
+    </a>
+    <a href="../">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+      <span><b>Portfolio</b><small>Projects, photos and videos</small></span>
+    </a>
+    <a href="https://www.linkedin.com/in/suryavadhani-ammu">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>
+      <span><b>LinkedIn</b><small>suryavadhani-ammu</small></span>
+    </a>
+    <a href="https://github.com/SuryavadhaniAVN">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5a3.9 3.9 0 0 1 1-2.7c-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .6 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+      <span><b>GitHub</b><small>SuryavadhaniAVN</small></span>
+    </a>
+    <a href="mailto:surya06ammu@gmail.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      <span><b>Email</b><small>surya06ammu@gmail.com</small></span>
+    </a>
+    <a href="../contact.vcf">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="3.5"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M19 8v6M16 11h6"/></svg>
+      <span><b>Save my contact</b><small>Adds me to your phone's contacts</small></span>
+    </a>
+  </nav>
+  <footer>suryavadhaniavn.github.io</footer>
+</main>
+</body>
+</html>
